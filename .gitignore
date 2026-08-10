@@ -1,0 +1,12 @@
+
+# Ignore an entire folder and everything inside it (always end with a slash)
+node_modules/
+dist/
+
+# Ignore all files matching a specific extension
+*.log
+*.tmp
+
+# Exclude an environment variables file
+.env
+.DS_Store

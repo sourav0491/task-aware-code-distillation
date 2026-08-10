@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "contextDistiller": {
+      "command": "npx",
+      "args": [
+        "tsx",
+        "/Users/sourav/side_hustle/task-aware code distillation/simplest demo/src/index.ts"
+      ]
+    }
+  }
+}
+

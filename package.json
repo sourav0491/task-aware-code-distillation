@@ -1,0 +1,28 @@
+{
+  "name": "simplest-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "debug": "npx @modelcontextprotocol/inspector node --import tsx --inspect src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "better-sqlite3": "^13.0.3",
+    "js-tiktoken": "^1.0.21",
+    "tree-sitter-javascript": "^0.25.0",
+    "web-tree-sitter": "^0.26.11"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.2.0",
+    "express": "^5.2.1",
+    "tsx": "^4.23.9",
+    "typescript": "^7.0.2"
+  }
+}
